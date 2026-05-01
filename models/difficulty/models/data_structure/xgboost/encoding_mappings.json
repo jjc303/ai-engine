@@ -1,0 +1,31 @@
+{
+  "type_to_onehot": {
+    "choice": 0,
+    "fill": 1,
+    "judge": 2,
+    "short_answer": 3
+  },
+  "expected_answer_type_to_onehot": {
+    "short_answer": 0,
+    "序列": 1,
+    "数值": 2,
+    "术语": 3,
+    "表达式": 4
+  },
+  "train_topic_freq": {
+    "树": 371,
+    "排序": 271,
+    "线性表": 132,
+    "查找": 152,
+    "文件": 40,
+    "递归": 13,
+    "链表": 70,
+    "图": 265,
+    "串": 2,
+    "栈队列": 139,
+    "哈希": 83,
+    "综合": 2
+  },
+  "num_types": 4,
+  "num_expected_answer_types": 5
+}

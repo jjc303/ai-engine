@@ -1,0 +1,97 @@
+{
+  "model_info": {
+    "subject": "data_structure",
+    "n_estimators": 400,
+    "n_features": 1056,
+    "n_manual_features": 32,
+    "n_vector_features": 1024
+  },
+  "feature_importance": {
+    "top_20": [
+      {
+        "feature": "vector_757",
+        "importance": 0.02316690981388092
+      },
+      {
+        "feature": "option_length_std",
+        "importance": 0.01117508951574564
+      },
+      {
+        "feature": "vector_892",
+        "importance": 0.010333332233130932
+      },
+      {
+        "feature": "vector_127",
+        "importance": 0.010192999616265297
+      },
+      {
+        "feature": "vector_191",
+        "importance": 0.010190946981310844
+      },
+      {
+        "feature": "vector_1022",
+        "importance": 0.009852000512182713
+      },
+      {
+        "feature": "vector_491",
+        "importance": 0.009556622244417667
+      },
+      {
+        "feature": "requires_multiple_steps",
+        "importance": 0.009091337211430073
+      },
+      {
+        "feature": "vector_816",
+        "importance": 0.0079484349116683
+      },
+      {
+        "feature": "vector_140",
+        "importance": 0.007879966869950294
+      },
+      {
+        "feature": "vector_722",
+        "importance": 0.007304259575903416
+      },
+      {
+        "feature": "blank_position",
+        "importance": 0.007127443794161081
+      },
+      {
+        "feature": "vector_120",
+        "importance": 0.006913512013852596
+      },
+      {
+        "feature": "vector_657",
+        "importance": 0.006811895873397589
+      },
+      {
+        "feature": "vector_55",
+        "importance": 0.0064404625445604324
+      },
+      {
+        "feature": "vector_794",
+        "importance": 0.006125106010586023
+      },
+      {
+        "feature": "vector_828",
+        "importance": 0.005981328897178173
+      },
+      {
+        "feature": "vector_342",
+        "importance": 0.00593052851036191
+      },
+      {
+        "feature": "vector_712",
+        "importance": 0.005827745888382196
+      },
+      {
+        "feature": "vector_221",
+        "importance": 0.005509203765541315
+      }
+    ],
+    "manual_vs_vector": {
+      "manual_importance": 0.05200575664639473,
+      "vector_importance": 0.9479944705963135
+    }
+  }
+}

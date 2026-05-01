@@ -1,0 +1,97 @@
+{
+  "model_info": {
+    "subject": "math",
+    "n_estimators": 400,
+    "n_features": 1159,
+    "n_manual_features": 135,
+    "n_vector_features": 1024
+  },
+  "feature_importance": {
+    "top_20": [
+      {
+        "feature": "type_onehot_1",
+        "importance": 0.021256009116768837
+      },
+      {
+        "feature": "vector_539",
+        "importance": 0.017994247376918793
+      },
+      {
+        "feature": "calc_steps",
+        "importance": 0.01711891032755375
+      },
+      {
+        "feature": "vector_713",
+        "importance": 0.013415590859949589
+      },
+      {
+        "feature": "vector_611",
+        "importance": 0.012853851541876793
+      },
+      {
+        "feature": "vector_712",
+        "importance": 0.012264692224562168
+      },
+      {
+        "feature": "vector_777",
+        "importance": 0.012184779159724712
+      },
+      {
+        "feature": "vector_242",
+        "importance": 0.012130523100495338
+      },
+      {
+        "feature": "vector_328",
+        "importance": 0.012088014744222164
+      },
+      {
+        "feature": "vector_653",
+        "importance": 0.011955221183598042
+      },
+      {
+        "feature": "vector_854",
+        "importance": 0.011159968562424183
+      },
+      {
+        "feature": "vector_358",
+        "importance": 0.010158493183553219
+      },
+      {
+        "feature": "vector_848",
+        "importance": 0.009819544851779938
+      },
+      {
+        "feature": "vector_105",
+        "importance": 0.009664829820394516
+      },
+      {
+        "feature": "vector_141",
+        "importance": 0.00920858047902584
+      },
+      {
+        "feature": "vector_498",
+        "importance": 0.008854788728058338
+      },
+      {
+        "feature": "vector_468",
+        "importance": 0.008616890758275986
+      },
+      {
+        "feature": "knowledge_onehot_58",
+        "importance": 0.008529162034392357
+      },
+      {
+        "feature": "vector_974",
+        "importance": 0.008474456146359444
+      },
+      {
+        "feature": "vector_189",
+        "importance": 0.008197644725441933
+      }
+    ],
+    "manual_vs_vector": {
+      "manual_importance": 0.09979528933763504,
+      "vector_importance": 0.900204598903656
+    }
+  }
+}

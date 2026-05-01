@@ -1,0 +1,85 @@
+{
+  "model_name": "difficulty_xgboost",
+  "model_type": "xgboost",
+  "description": "题目难度评级模型",
+  "version": "1.0.0",
+  "subjects": {
+    "data_structure": {
+      "name": "数据结构",
+      "description": "数据结构学科难度评级模型",
+      "data": {
+        "raw_dir": "data/data_structure/raw",
+        "processed_dir": "data/data_structure/processed"
+      },
+      "training": {
+        "n_estimators": 100,
+        "cv": 3,
+        "param_grid": {
+          "max_depth": [4, 5, 6],
+          "learning_rate": [0.08, 0.1],
+          "n_estimators": [100, 150],
+          "subsample": [0.8, 0.9],
+          "colsample_bytree": [0.8]
+        }
+      },
+      "models": {
+        "xgboost": {
+          "model_file": "models/data_structure/xgboost/model.json",
+          "feature_keys_file": "models/data_structure/xgboost/feature_keys.json",
+          "encoding_mappings_file": "models/data_structure/xgboost/encoding_mappings.json"
+        }
+      },
+      "outputs": {
+        "visualizations_dir": "outputs/data_structure/visualizations"
+      }
+    },
+    "math": {
+      "name": "数学",
+      "description": "数学学科难度评级模型",
+      "data": {
+        "raw_dir": "data/math/raw",
+        "processed_dir": "data/math/processed"
+      },
+      "training": {
+        "n_estimators": 150,
+        "cv": 3,
+        "param_grid": {
+          "max_depth": [4, 5, 6],
+          "learning_rate": [0.08, 0.1],
+          "n_estimators": [100, 150],
+          "subsample": [0.8, 0.9],
+          "colsample_bytree": [0.8, 0.9]
+        }
+      },
+      "models": {
+        "xgboost": {
+          "model_file": "models/math/xgboost/model.json",
+          "feature_keys_file": "models/math/xgboost/feature_keys.json",
+          "encoding_mappings_file": "models/math/xgboost/encoding_mappings.json"
+        }
+      },
+      "outputs": {
+        "visualizations_dir": "outputs/math/visualizations"
+      }
+    }
+  },
+  "training": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "n_estimators": 100,
+    "cv": 3,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "xgb_device": "cuda",
+    "xgb_tree_method": "hist"
+  },
+  "embedding": {
+    "base_url": "https://dashscope.aliyuncs.com",
+    "model": "text-embedding-v4",
+    "dimension": 1024,
+    "batch_size": 16,
+    "timeout_seconds": 30,
+    "max_retries": 3,
+    "text_type": "document"
+  }
+}
