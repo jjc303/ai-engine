@@ -103,8 +103,13 @@ app = FastAPI(
 这对联调、部署排障和前端状态展示都更直接。
 """,
     version=settings.APP_VERSION,
-    lifespan=lifespan
+    lifespan=lifespan,
+    root_path="/ai"
 )
+
+@app.get("/")
+def read_root():
+    return {"message": "Hello from AI Engine"}
 
 
 # 全局异常处理
